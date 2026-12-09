@@ -192,7 +192,7 @@ function gallery() {
     </ol>
     <p class="meta">For programs: <a href="index.json">index.json</a> (format <code>zuhause-katalog/1</code>).</p>
   </section>
-  <footer>Updated ${new Date().toISOString().slice(0, 10)} · Content available under the free license stated for each item.</footer>
+  <footer><a class="portfolio-link" href="https://mupf-dev.github.io/en/" rel="noopener">← All projects</a> · Updated ${new Date().toISOString().slice(0, 10)} · Content available under the free license stated for each item.</footer>
 </main>
 <script>
   const q = document.getElementById('q');
