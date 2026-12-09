@@ -26,7 +26,8 @@ jobs:
       - run: npm run check
 
   build:
-    if: github.event_name != 'pull_request'
+    # Nur auf GitHub: Forgejo führt .github/workflows ebenfalls aus, hat aber keine Pages-Actions.
+    if: github.event_name != 'pull_request' && github.server_url == 'https://github.com'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
